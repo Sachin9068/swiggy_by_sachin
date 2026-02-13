@@ -1,0 +1,54 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+ </head>
+ <body>
+    
+
+    <div class="head">
+        <button id="filter">filter</button>
+        <button id="Offers">Offers</button>
+        <button id="Rating">Rating</button>
+        <button id="Serve Alcohol">Serve Alcohol</button>
+        <button id="Open now">Open now</button>
+    </div>
+
+    <div id="root">
+        
+    </div>
+
+      <div class="hidden" id="filter-container">
+    <!-- Header -->
+   
+
+    <!-- Sort by Section -->
+    <div class="filter-section">
+      <h3>Sort by</h3>
+      <label class="filter-option">
+        <input type="radio" name="sort" value="rating"> Popularity
+      </label>
+      <label class="filter-option">
+        <input type="radio" name="sort" value="High to Low"> Rating: High to Low
+      </label>
+      <label class="filter-option">
+        <input type="radio" name="sort" value="Low to High"> Cost: Low to High
+      </label>
+      <label class="filter-option">
+        <input type="radio" name="sort" value="Distance"> Distance
+      </label>
+    </div>
+
+    <!-- Footer -->
+    <div class="filter-footer">
+      <button id="clear-btn">Clear all</button>
+      <button id="apply-btn">Apply</button>
+    </div>
+  </div>
+
+ <script src="./second.js"></script>
+ </body>
+ </html>
